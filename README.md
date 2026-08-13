@@ -1,6 +1,8 @@
 # Manni-Fusion
 
-**Skizzieren, extrudieren, drucken.** Ein kleines CAD für den
+**Yes, we CAD.**
+
+Skizzieren, extrudieren, drucken. Ein kleines CAD für den
 Hausgebrauch: 2D-Skizze zeichnen, Features stapeln, als STL an den
 Slicer geben oder als STEP exportieren. Keine Cloud, kein Konto, kein
 Abo, keine Dokumentgrenze - die Dateien liegen bei dir.
